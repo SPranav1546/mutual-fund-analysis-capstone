@@ -1,0 +1,6 @@
+insight_number,topic,finding,supporting_report
+1,Historical downside risk,Highest 95% VaR loss was 2.69% for AMFI code 119599.,var_cvar_report.csv
+2,Investor cohorts,Cohort 2024 recorded the highest total investment.,investor_cohort_report.csv
+3,SIP continuity,2.06% of investors with at least 6 SIP transactions were classified as regular.,sip_continuity_summary.csv
+4,Risk-adjusted performance,Highest reported Sharpe ratio was 7.68.,clean_scheme_performance.csv
+5,Sector concentration,Highest sector HHI was 2968.28 for Axis Bluechip Fund - Regular - Growth.,sector_hhi_report.csv
