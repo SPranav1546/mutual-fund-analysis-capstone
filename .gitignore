@@ -1,8 +1,35 @@
+﻿# Python cache and virtual environments
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
 .venv/
 venv/
+
+# Environment variables and secrets
 .env
-*.db
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# OS and editor files
 .DS_Store
+Thumbs.db
+.vscode/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+*.backup*
+scratch/
+scratch_inspect/
+
+# Temporary Power BI backups
+~*.pbix
