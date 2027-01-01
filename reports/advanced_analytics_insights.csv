@@ -1,6 +1,6 @@
-insight_number,topic,finding,supporting_report
-1,Historical downside risk,Highest 95% VaR loss was 2.69% for AMFI code 119599.,var_cvar_report.csv
-2,Investor cohorts,Cohort 2024 recorded the highest total investment.,investor_cohort_report.csv
-3,SIP continuity,2.06% of investors with at least 6 SIP transactions were classified as regular.,sip_continuity_summary.csv
-4,Risk-adjusted performance,Highest reported Sharpe ratio was 7.68.,clean_scheme_performance.csv
-5,Sector concentration,Highest sector HHI was 2968.28 for Axis Bluechip Fund - Regular - Growth.,sector_hhi_report.csv
+insight_number,topic,finding,supporting_report,audit_caveat
+1,Historical downside risk (95% VaR/CVaR),Highest 95% daily VaR loss was 2.69% (CVaR 3.24%) for AMFI code 119599.0 (weekday-only NAV series; identity provisional).,var_cvar_report.csv,AMFI identity unverified; weekday-only NAV (no holiday adjustment).
+2,Investor cohorts (simulated),"Cohort 2024 recorded the highest total investment (INR 2,258,062,304 across 4,803 investors; 2025 covers Jan-May only).",investor_cohort_report.csv,"Simulated transaction dataset (32,778 rows); illustrative only."
+3,SIP continuity (simulated),"2.06% (28 of 1,362) of investors with at least 6 SIP transactions met the regular continuity rule.",sip_continuity_summary.csv,Simulated transaction timing drives low continuity rate; not real investor behaviour.
+4,Risk-adjusted performance (validated Sharpe),"Highest recomputed Sharpe ratio (Rf = 6.5% p.a., compounded daily, 252 periods) was 1.463 for AMFI code 148567 (provisional name: Mirae Asset Large Cap Fund - Regular - Growth).",data/processed/sharpe_ratio.csv,Supplied clean_scheme_performance.csv Sharpe values 7.68/6.18/5.14 (Liquid funds) equal 3Y return and are flagged SUSPICIOUS_EQUALS_3Y_RETURN; excluded from validated results.
+5,Sector concentration (HHI),Highest normalised sector HHI was 2968.28 for AMFI code 119092 (provisional name: Axis Bluechip Fund - Regular - Growth); average across 34 Equity codes was 2029.28.,sector_hhi_report.csv,Single holdings snapshot dated 2025-12-31; AMFI-to-holdings mapping unverified.

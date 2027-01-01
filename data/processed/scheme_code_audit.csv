@@ -1,0 +1,41 @@
+amfi_code,expected_scheme_name,actual_scheme_name,expected_fund_house,actual_fund_house,name_similarity_pct,fund_house_match,status
+119551,SBI Bluechip Fund - Regular Plan - Growth,Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment,SBI Mutual Fund,Aditya Birla Sun Life Mutual Fund,36.17,False,MISMATCH
+119552,SBI Bluechip Fund - Direct Plan - Growth,Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - MONTHLY DCW Payout,SBI Mutual Fund,Aditya Birla Sun Life Mutual Fund,47.31,False,MISMATCH
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Large Cap Fund - Direct Plan - Growth,SBI Mutual Fund,SBI Mutual Fund,73.02,True,REVIEW
+119599,SBI Small Cap Fund - Direct Plan - Growth,Sundaram Entertainment Opportunities Fund -Direct Plan - Growth Option,SBI Mutual Fund,Sundaram Mutual Fund,50.55,False,MISMATCH
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,HDFC Conservative Hybrid Fund - Direct Plan - IDCW Quarterly,SBI Mutual Fund,HDFC Mutual Fund,36.14,False,MISMATCH
+100016,HDFC Top 100 Fund - Regular Plan - Growth,,HDFC Mutual Fund,,0.0,True,REVIEW
+125497,HDFC Top 100 Fund - Direct Plan - Growth,SBI SMALL CAP FUND - Direct Plan - Growth,HDFC Mutual Fund,SBI Mutual Fund,72.13,False,MISMATCH
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,Aditya Birla Sun Life Large & Mid Cap Fund - Regular Plan - GROWTH,HDFC Mutual Fund,Aditya Birla Sun Life Mutual Fund,55.56,False,MISMATCH
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,SBI BANKING & PSU DEBT FUND - Regular Plan - Growth,HDFC Mutual Fund,SBI Mutual Fund,36.36,False,MISMATCH
+100025,HDFC Short Term Debt Fund - Regular - Growth,,HDFC Mutual Fund,,0.0,True,REVIEW
+120503,ICICI Pru Bluechip Fund - Regular - Growth,Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option,ICICI Prudential MF,Axis Mutual Fund,42.67,False,MISMATCH
+120504,ICICI Pru Bluechip Fund - Direct - Growth,Axis Midcap Fund - Direct Plan - IDCW Option,ICICI Prudential MF,Axis Mutual Fund,45.45,False,MISMATCH
+120505,ICICI Pru Midcap Fund - Regular - Growth,Axis Midcap Fund - Direct Plan - Growth Option,ICICI Prudential MF,Axis Mutual Fund,62.69,False,MISMATCH
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,Invesco India Money Market Fund - Direct Plan - Daily IDCW,ICICI Prudential MF,Invesco Mutual Fund,40.0,False,MISMATCH
+120507,ICICI Pru Liquid Fund - Regular - Growth,Invesco India Money Market Fund - Direct Plan - Growth,ICICI Prudential MF,Invesco Mutual Fund,51.35,False,MISMATCH
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India Large Cap Fund - Direct Plan - Growth Option,Nippon India MF,Nippon India Mutual Fund,81.48,False,MISMATCH
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India Large Cap Fund - Direct Plan - Bonus Option,Nippon India MF,Nippon India Mutual Fund,78.48,False,MISMATCH
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India Large Cap Fund - Direct Plan - IDCW Option,Nippon India MF,Nippon India Mutual Fund,63.29,False,MISMATCH
+118635,Nippon India ETF Nifty 50 BeES,,Nippon India MF,,0.0,True,REVIEW
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Edelweiss Liquid Fund-Direct Plan-Growth Option,Nippon India MF,Edelweiss Mutual Fund,40.96,False,MISMATCH
+120841,Kotak Bluechip Fund - Regular - Growth,Quant Mid Cap Fund - Direct Plan - Growth Option,Kotak Mahindra MF,quant Mutual Fund,50.75,False,MISMATCH
+120842,Kotak Emerging Equity Fund - Regular - Growth,Quant Flexi Cap Fund - Direct Plan - IDCW Option,Kotak Mahindra MF,quant Mutual Fund,35.62,False,MISMATCH
+120843,Kotak Flexicap Fund - Regular - Growth,Quant Flexi Cap Fund - Direct Plan - Growth Option,Kotak Mahindra MF,quant Mutual Fund,66.67,False,MISMATCH
+120844,Kotak Liquid Fund - Regular - Growth,Quant Money Market Fund-Dividend Option-Direct Plan,Kotak Mahindra MF,quant Mutual Fund,27.78,False,MISMATCH
+119092,Axis Bluechip Fund - Regular - Growth,HDFC Money Market Fund - Direct Plan - Growth Option,Axis Mutual Fund,HDFC Mutual Fund,45.71,False,MISMATCH
+119093,Axis Bluechip Fund - Direct - Growth,HDFC Money Market Fund - Direct Plan - Daily IDCW Option,Axis Mutual Fund,HDFC Mutual Fund,38.89,False,MISMATCH
+119094,Axis Midcap Fund - Regular - Growth,HDFC Money Market Fund - Direct Plan - Weekly IDCW Option,Axis Mutual Fund,HDFC Mutual Fund,30.56,False,MISMATCH
+119095,Axis Small Cap Fund - Regular - Growth,DSP Focused Fund - Direct Plan - IDCW,Axis Mutual Fund,DSP Mutual Fund,38.6,False,MISMATCH
+101206,ABSL Frontline Equity Fund - Regular - Growth,SBI OVERNIGHT FUND - Regular Plan - Growth,Aditya Birla Sun Life MF,SBI Mutual Fund,60.87,False,MISMATCH
+101207,ABSL Small Cap Fund - Regular - Growth,UTI-Fixed Maturity Plan Yearly Series - July 2005-Dividend Option,Aditya Birla Sun Life MF,UTI Mutual Fund,21.69,False,MISMATCH
+101208,ABSL Liquid Fund - Regular - Growth,UTI-Fixed Maturity Plan Yearly Series - July 2005-Growth Option,Aditya Birla Sun Life MF,UTI Mutual Fund,30.38,False,MISMATCH
+102885,UTI Nifty 50 Index Fund - Regular - Growth,SBI AGGRESSIVE HYBRID FUND - Regular Plan - Growth,UTI Mutual Fund,SBI Mutual Fund,61.11,False,MISMATCH
+102886,UTI Mid Cap Fund - Regular - Growth,,UTI Mutual Fund,,0.0,True,REVIEW
+102887,UTI Flexi Cap Fund - Regular - Growth,,UTI Mutual Fund,,0.0,True,REVIEW
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mahindra Manulife Focused Fund - Direct Plan - Growth,Mirae Asset MF,Mahindra Manulife Mutual Fund,53.85,False,MISMATCH
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,,Mirae Asset MF,,0.0,True,REVIEW
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mahindra Manulife Focused Fund - Direct Plan - IDCW,Mirae Asset MF,Mahindra Manulife Mutual Fund,42.11,False,MISMATCH
+149322,DSP Top 100 Equity Fund - Regular - Growth,ITI Banking and Financial Services Fund - Direct Plan - IDCW Option,DSP Mutual Fund,ITI Mutual Fund,27.91,False,MISMATCH
+149323,DSP Midcap Fund - Regular - Growth,ITI Banking and Financial Services Fund - Regular Plan - IDCW Option,DSP Mutual Fund,ITI Mutual Fund,41.98,False,MISMATCH
+149324,DSP Small Cap Fund - Regular - Growth,ITI Banking and Financial Services Fund - Regular Plan - Growth Option,DSP Mutual Fund,ITI Mutual Fund,49.41,False,MISMATCH

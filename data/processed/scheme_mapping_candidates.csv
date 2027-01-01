@@ -1,0 +1,201 @@
+original_amfi_code,expected_scheme_name,expected_fund_house,candidate_rank,candidate_amfi_code,candidate_scheme_name,similarity_pct
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,1,103215,SBI FLEXICAP FUND - Regular Plan - Growth,89.19
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,2,105274,SBI LIQUID FUND - Regular Plan - Growth,88.89
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,3,105280,SBI LIQUID FUND - Regular Plan - Growth,88.89
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,4,103504,SBI Large Cap Fund - Regular Plan - Growth,88.0
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,5,113099,SBI PSU FUND - Regular Plan - Growth,86.96
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,1,119718,SBI FLEXICAP FUND - Direct Plan - Growth,88.89
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,2,119800,SBI LIQUID FUND - Direct Plan - Growth,88.57
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,3,119598,SBI Large Cap Fund - Direct Plan - Growth,87.67
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,4,119711,SBI MNC FUND - Direct Plan - Growth,86.57
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,5,119732,SBI PSU FUND - Direct Plan - Growth,86.57
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,1,125494,SBI SMALL CAP FUND - Regular Plan - Growth,100.0
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,2,148617,UTI Small Cap Fund - Regular Plan - Growth,94.74
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,3,105989,DSP Small Cap Fund - Regular Plan - Growth,94.74
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,4,153869,Samco Small Cap Fund - Regular Plan - Growth,92.31
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,5,153909,Helios Small Cap Fund - Regular Plan - Growth,91.14
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,1,125497,SBI SMALL CAP FUND - Direct Plan - Growth,100.0
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,2,119212,DSP Small Cap Fund - Direct Plan - Growth,94.59
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,3,148618,UTI Small Cap Fund - Direct Plan - Growth,94.59
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,4,153868,Samco Small Cap Fund - Direct Plan - Growth,92.11
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,5,152004,LIC MF Small Cap Fund - Direct Plan - Growth,90.91
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,1,101932,SBI GILT FUND - Regular Plan - Growth,90.41
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,2,101934,SBI GILT FUND - Regular Plan - Growth,90.41
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,3,101001,SBI GILT FUND - Regular Plan - Growth,90.41
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,4,100317,LIC MF Gilt Fund - Regular Plan - Growth,86.84
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,5,153153,SBI Quant Fund - Regular Plan - Growth,86.49
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,1,151013,HSBC Gilt Fund - Regular Plan - Growth,81.69
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,2,112429,L&T Gilt Fund - Regular Plan - Growth,80.0
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,3,100084,DSP Gilt Fund - Regular Plan - Growth,80.0
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,4,101083,HDFC Gilt Fund - Regular Plan - Growth Option,79.49
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,5,101084,HDFC Gilt Fund - Regular Plan - Growth Option,79.49
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,1,151014,HSBC Gilt Fund - Direct Plan - Growth,81.16
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,2,119425,L&T Gilt Fund - Direct Plan - Growth,79.41
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,3,119054,DWS Gilt Fund - Direct Plan - Growth,79.41
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,4,119099,DSP Gilt Fund - Direct Plan - Growth,79.41
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,5,119116,HDFC Gilt Fund - Direct Plan - Growth Option,78.95
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,1,152830,HSBC India Export Opportunities Fund - Regular Plan - Growth,80.39
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,2,152587,Samco Special Opportunities Fund - Regular Plan - Growth,77.55
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,3,149153,HSBC Mid Cap Fund - Regular - Growth,76.92
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,4,141923,HDFC Housing Opportunities Fund - Regular Plan - Growth Option,76.92
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,5,119049,DWS Cash Opportunities Fund - Direct Plan - Growth,76.09
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,1,119049,DWS Cash Opportunities Fund - Direct Plan - Growth,81.32
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,2,152829,HSBC India Export Opportunities Fund - Direct Plan - Growth,80.0
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,3,112065,Sundaram CAPEX Opportunities Fund-Inst Growth,77.78
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,4,152586,Samco Special Opportunities Fund - Direct Plan - Growth,77.08
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,5,141924,HDFC Housing Opportunities Fund - Direct Plan - Growth Option,76.47
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,1,101563,Sundaram Short Term Debt Fund Regular Plan - Growth,83.15
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,2,101304,DSP Short Term Fund - Regular Plan - Growth,81.01
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,3,113047,HDFC Short Term Fund - Regular Plan - Growth Option,80.46
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,4,116299,L&T Short Term Bond Fund - Regular Plan - Growth,78.57
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,5,106231,SBI SHORT TERM FUND - Regular Plan - Growth,78.48
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,1,117620,ICICI Prudential US Bluechip Equity Fund - Regular Plan - Growth,77.55
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,2,103340,ICICI Prudential Liquid Fund - - Regular Plan - Growth,76.74
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,3,148989,ICICI Prudential Flexi Cap fund - Regular Plan - Growth,76.4
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,4,147345,ICICI Prudential MNC Fund - Regular Plan - Growth,74.7
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,5,106823,ICICI Prudential Small Cap Fund - Regular Plan - Growth,74.16
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,1,120186,ICICI Prudential US Bluechip Equity Fund - Direct Plan - Growth,77.08
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,2,120197,ICICI Prudential Liquid Fund - - Direct Plan - Growth,76.19
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,3,148990,ICICI Prudential Flexi Cap fund - Direct Plan - Growth,75.86
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,4,147346,ICICI Prudential MNC Fund - Direct Plan - Growth,74.07
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,5,120591,ICICI Prudential Small Cap Fund - Direct Plan - Growth,73.56
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,1,102528,ICICI Prudential Mid Cap Fund - Regular Plan - Growth,84.71
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,2,149153,HSBC Mid Cap Fund - Regular - Growth,82.35
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,3,101228,ICICI Prudential Multi Cap Fund - Regular Plan - Growth,80.46
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,4,152001,LIC MF Mid Cap Fund - Regular Plan - Growth,80.0
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,5,100349,ICICI Prudential Large & Mid Cap Fund - Regular Plan - Growth,79.12
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,1,154741,ICICI Prudential Contra Fund - Regular Plan - Growth,75.27
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,2,145535,ICICI Prudential Overnight Fund - Regular Plan - Growth,75.0
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,3,112096,ICICI Prudential Dynamic Term Fund - Regular Plan - Growth,74.75
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,4,101758,ICICI Prudential Short Term Fund - Regular Plan - Growth,74.23
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,5,102741,ICICI Prudential Medium Term Fund - Regular Plan - Growth,73.47
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,1,103340,ICICI Prudential Liquid Fund - - Regular Plan - Growth,85.71
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,2,115812,MS Liquid Fund - Regular- Growth,83.08
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,3,114514,Daiwa Liquid Fund - Regular - Growth,82.35
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,4,101750,ICICI Prudential Liquid Fund Retail Growth,82.05
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,5,101185,LIC MF Liquid Fund - Regular Plan - Growth,81.08
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,1,106235,Nippon India Large Cap Fund - Regular Plan - Growth Option,87.5
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,2,100471,Franklin India Large Cap Fund - Regular Plan - Growth,85.71
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,3,112098,Invesco India Large Cap Fund - Regular Plan - Growth,84.44
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,4,148982,BANK OF INDIA LARGE CAP FUND - Regular Plan - Growth,84.44
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,5,148491,Principal Large Cap Fund - Regular Growth,83.95
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,1,118632,Nippon India Large Cap Fund - Direct Plan - Growth Option,87.23
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,2,118531,Franklin India Large Cap Fund - Direct Plan - Growth,85.39
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,3,120392,Invesco India Large Cap Fund - Direct Plan - Growth,84.09
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,4,148980,BANK OF INDIA LARGE CAP FUND - Direct Plan - Growth,84.09
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,5,148524,Principal Large Cap Fund - Direct Growth,83.54
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,1,113177,Nippon India Small Cap Fund - Regular Plan - Growth Option,87.5
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,2,103360,Franklin India Small Cap Fund - Regular Plan - Growth,85.71
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,3,145139,Invesco India Small Cap Fund - Regular Plan - Growth,84.44
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,4,145677,BANK OF INDIA SMALL CAP FUND - Regular Plan - Growth,84.44
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,5,118778,Nippon India Small Cap Fund - Direct Plan - Growth Option,82.11
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,1,140084,Nippon India ETF Nifty 50 BeES - Direct Plan,83.33
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,2,121146,Nippon India ETF Nifty 100 - Direct Plan,76.47
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,3,140087,Nippon India ETF Nifty Bank BeES - Direct Plan,75.68
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,4,140094,Nippon India ETF Nifty 50 Shariah BeES - Direct Plan,75.0
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,5,148408,Nippon India ETF Nifty IT - Direct Plan,74.63
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,1,109720,Nippon India Gilt Fund - Regular Plan - Growth Option,76.29
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,2,114616,Nippon India Gold Savings Fund - Regular Plan - Growth Option,74.29
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,3,127151,JPMorgan India Government Securities Fund - Regular Plan - Growth Option,74.14
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,4,100493,Franklin India Gilt Fund - Regular Plan - Growth,73.91
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,5,149328,Nippon India Taiwan Equity Fund - Regular Plan - Growth Option,73.58
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,1,100829,Kotak Liquid-Regular (Growth),81.97
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,2,100835,Kotak Liquid Fund - Regular Plan - Growth,81.69
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,3,114458,Kotak Large Cap Fund - Regular Plan - Growth,81.08
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,4,112090,Kotak Flexi Cap Fund - Regular Plan - Growth,81.08
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,5,152913,Kotak MNC Fund - Regular Plan - Growth,79.41
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,1,100835,Kotak Liquid Fund - Regular Plan - Growth,76.92
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,2,100829,Kotak Liquid-Regular (Growth),76.47
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,3,100265,Kotak Gilt Fund - Regular Plan - Growth,76.32
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,4,151878,Kotak Quant Fund - Regular Plan - Growth,75.32
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,5,154151,Kotak Services Fund - Regular Plan - Growth,75.0
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,1,112090,Kotak Flexi Cap Fund - Regular Plan - Growth,91.89
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,2,120166,Kotak Flexi Cap Fund - Direct Plan - Growth,84.93
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,3,118043,L&T Flexicap Fund-Regular Plan-Growth,84.51
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,4,114458,Kotak Large Cap Fund - Regular Plan - Growth,83.78
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,5,149182,Kotak Multi Cap Fund - Regular Plan - Growth,83.78
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,1,100835,Kotak Liquid Fund - Regular Plan - Growth,92.75
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,2,100829,Kotak Liquid-Regular (Growth),91.53
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,3,115812,MS Liquid Fund - Regular- Growth,88.52
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,4,114514,Daiwa Liquid Fund - Regular - Growth,87.5
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,5,154581,ASK Liquid Fund - Regular Plan - Growth,86.57
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,1,115812,MS Liquid Fund - Regular- Growth,80.65
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,2,114514,Daiwa Liquid Fund - Regular - Growth,80.0
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,3,149167,Axis Value Fund - Regular Plan - Growth Option,74.67
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,4,101696,HSBC Cash Fund - Regular - Growth,74.19
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,5,112210,Axis Liquid Fund - Regular Plan - Growth Option,73.68
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,1,119181,Daiwa Liquid Fund - Direct - Growth,79.37
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,2,149166,Axis Value Fund - Direct Plan - Growth Option,73.97
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,3,120389,Axis Liquid Fund - Direct Plan - Growth Option,72.97
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,4,141925,Axis Flexi Cap Fund - Direct Plan - Growth Option,72.73
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,5,120304,UTI - Liquid Fund - Direct Plan - Growth,72.73
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,1,149153,HSBC Mid Cap Fund - Regular - Growth,88.89
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,2,104481,DSP Midcap Fund - Regular Plan - Growth,84.85
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,3,102941,SBI MIDCAP FUND - Regular Plan - Growth,84.85
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,4,114564,Axis Midcap Fund - Regular Plan - Growth Option,83.78
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,5,151034,HSBC Midcap Fund - Regular Plan - Growth,83.58
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,1,125494,SBI SMALL CAP FUND - Regular Plan - Growth,86.11
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,2,105989,DSP Small Cap Fund - Regular Plan - Growth,86.11
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,3,148617,UTI Small Cap Fund - Regular Plan - Growth,86.11
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,4,153909,Helios Small Cap Fund - Regular Plan - Growth,85.33
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,5,125350,Axis Small Cap Fund - Regular Plan - Growth Option,85.0
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,1,115812,MS Liquid Fund - Regular- Growth,77.14
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,2,106979,Franklin Asian Equity Fund - Regular Plan - Growth,75.86
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,3,118191,L&T Hybrid Equity Fund- Regular Plan - Growth,74.7
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,4,114514,Daiwa Liquid Fund - Regular - Growth,73.97
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,5,154581,ASK Liquid Fund - Regular Plan - Growth,73.68
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,1,154214,Abakkus Small Cap Fund - Regular Plan - Growth,86.84
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,2,105989,DSP Small Cap Fund - Regular Plan - Growth,86.11
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,3,125494,SBI SMALL CAP FUND - Regular Plan - Growth,86.11
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,4,102875,Kotak Small Cap Fund - Regular Plan - Growth,83.78
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,5,153869,Samco Small Cap Fund - Regular Plan - Growth,83.78
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,1,115812,MS Liquid Fund - Regular- Growth,93.33
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,2,114514,Daiwa Liquid Fund - Regular - Growth,88.89
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,3,154581,ASK Liquid Fund - Regular Plan - Growth,87.88
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,4,154047,Abakkus Liquid Fund - Regular Plan - Growth,85.71
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,5,105274,SBI LIQUID FUND - Regular Plan - Growth,84.85
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,1,100822,UTI Nifty 50 Index Fund - Regular Plan - Growth,93.83
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,2,148361,L&T Nifty 50 Index Fund - Regular Plan - Growth,88.89
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,3,143340,UTI - Nifty Next 50 Index Fund - Regular Plan - Growth,88.37
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,4,149040,Navi Nifty 50 Index Fund - Regular Plan - Growth,87.8
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,5,152906,SBI Nifty 500 Index Fund - Regular Plan - Growth,87.8
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,1,102394,UTI - Mid Cap Fund - Regular Plan - Growth,92.54
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,2,149153,HSBC Mid Cap Fund - Regular - Growth,88.89
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,3,153516,UTI Multi Cap Fund - Regular Plan - Growth,86.96
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,4,112496,L&T Mid Cap Fund-Regular Plan-Growth,86.57
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,5,100664,UTI Large & Mid Cap Fund - Regular Plan - Growth,84.93
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,1,100669,UTI - Flexi Cap Fund. - Regular Plan - Growth,92.96
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,2,153542,UNIFI FLEXI CAP FUND - Regular Plan - GROWTH,87.67
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,3,143787,Navi Flexi Cap Fund - Regular Plan - Growth,86.11
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,4,118043,L&T Flexicap Fund-Regular Plan-Growth,85.71
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,5,120662,UTI - Flexi Cap Fund. - Direct Plan - Growth,85.71
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,1,107578,Mirae Asset Large Cap Fund - Regular Plan - Growth,94.25
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,2,112932,Mirae Asset Large & Midcap Fund - Regular Plan - Growth,91.11
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,3,118825,Mirae Asset Large Cap Fund - Direct Plan - Growth,88.37
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,4,151414,Mirae Asset Flexi Cap Fund - Regular Plan - Growth,87.36
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,5,118834,Mirae Asset Large & Midcap Fund - Direct Plan - Growth,85.39
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,1,147479,Mirae Asset Midcap Fund - Regular Plan - Growth,78.26
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,2,151414,Mirae Asset Flexi Cap Fund - Regular Plan - Growth,77.89
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,3,107578,Mirae Asset Large Cap Fund - Regular Plan - Growth,77.89
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,4,151812,Mirae Asset Multicap Fund - Regular Plan - Growth,76.6
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,5,111646,Mirae Asset Liquid Fund - Regular Plan - Growth,76.09
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,1,135784,Mirae Asset ELSS Tax Saver Fund - Regular Plan - Growth,89.13
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,2,135781,Mirae Asset ELSS Tax Saver Fund - Direct Plan - Growth,83.52
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,3,107695,Mirae Asset Savings Fund-Regular Plan- Growth,82.35
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,4,142642,Mirae Asset Short Term Fund - Regular Plan - Growth,81.82
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,5,145820,Shriram ELSS Tax Saver Fund - Regular Plan - Growth,81.82
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,1,147303,DSP Quant Fund - Regular Plan - Growth,75.0
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,2,118191,L&T Hybrid Equity Fund- Regular Plan - Growth,75.0
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,3,117311,IDBI India Top 100 Equity Fund Growth,74.67
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,4,115812,MS Liquid Fund - Regular- Growth,74.63
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,5,136563,DSP Equity Savings Fund - Regular Plan - Growth,74.07
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,1,104481,DSP Midcap Fund - Regular Plan - Growth,92.31
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,2,149153,HSBC Mid Cap Fund - Regular - Growth,90.32
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,3,102941,SBI MIDCAP FUND - Regular Plan - Growth,86.15
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,4,152307,DSP Multi Cap Fund - Regular Plan - Growth,85.29
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,5,151034,HSBC Midcap Fund - Regular Plan - Growth,84.85
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,1,105989,DSP Small Cap Fund - Regular Plan - Growth,92.96
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,2,125494,SBI SMALL CAP FUND - Regular Plan - Growth,87.32
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,3,119212,DSP Small Cap Fund - Direct Plan - Growth,85.71
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,4,153869,Samco Small Cap Fund - Regular Plan - Growth,84.93
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,5,152307,DSP Multi Cap Fund - Regular Plan - Growth,84.51

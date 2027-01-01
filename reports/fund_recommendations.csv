@@ -1,4 +1,10 @@
-rank,amfi_code,scheme_name,fund_house,risk_grade,sharpe_ratio,return_3yr_pct,max_drawdown_pct
-1,120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,Low,7.68,7.68,-2.62
-2,120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,Low,6.18,6.18,-3.81
-3,101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,Low,5.14,5.14,-3.66
+risk_appetite,rank,amfi_code,scheme_name,fund_house,risk_grade,sharpe_ratio,supplied_sharpe_ratio,supplied_sharpe_flag,cagr_3yr_pct,max_drawdown_pct,amfi_audit_status
+Low,1,120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,Low,0.9041623305389641,7.68,SUSPICIOUS_EQUALS_3Y_RETURN,7.392538786263403,-0.09773140045925555,MISMATCH
+Low,2,120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,Low,0.30425182333434436,6.18,SUSPICIOUS_EQUALS_3Y_RETURN,6.694394239074852,-0.11629327956168556,MISMATCH
+Low,3,119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,Low,-0.1757233632822941,1.52,LARGE_GAP_VS_RECOMPUTED,5.838988442093762,-4.328728923970093,MISMATCH
+Moderate,1,148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,Moderate,1.46250402900308,1.06,OK,33.991970400445304,-11.265729075028275,MISMATCH
+Moderate,2,119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,Moderate,1.222947214685128,0.88,OK,30.448613060027817,-15.012385498645331,MISMATCH
+Moderate,3,118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,Moderate,1.0959175992660921,1.0,OK,22.646647456747715,-17.41407508665723,MISMATCH
+High,1,120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,Moderately High,1.3194419817117222,0.98,OK,29.57511058901836,-12.97396816518679,MISMATCH
+High,2,148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,High,1.2463441409620546,0.8,OK,29.17135767741186,-16.39674294693263,MISMATCH
+High,3,120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,High,1.1905585963067509,0.95,OK,31.769242852237323,-18.188513572116292,MISMATCH
